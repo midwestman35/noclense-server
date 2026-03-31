@@ -1,0 +1,46 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "functions": {
+    "api/parse.ts": {
+      "maxDuration": 300,
+      "memory": 3008
+    },
+    "api/logs/index.ts": {
+      "maxDuration": 30
+    },
+    "api/counts/index.ts": {
+      "maxDuration": 30
+    },
+    "api/timeline/index.ts": {
+      "maxDuration": 30
+    },
+    "api/sessions/index.ts": {
+      "maxDuration": 30
+    },
+    "api/clear/index.ts": {
+      "maxDuration": 30
+    },
+    "api/health.ts": {
+      "maxDuration": 10
+    },
+    "api/init-db.ts": {
+      "maxDuration": 30
+    },
+    "api/upload.ts": {
+      "maxDuration": 15
+    },
+    "api/blob-upload-token.ts": {
+      "maxDuration": 30
+    }
+  },
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Access-Control-Allow-Methods", "value": "GET, POST, DELETE, OPTIONS" },
+        { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "noclense-server",
+  "version": "1.0.0",
+  "description": "Backend log processing server for NocLense",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "dev:local": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "deploy": "vercel --prod",
+    "lint": "eslint src/",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^0.10.0",
+    "@vercel/blob": "^0.27.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.0",
+    "@vercel/node": "^5.6.22",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vercel": "^39.0.0",
+    "vitest": "^3.0.0"
+  }
+}
